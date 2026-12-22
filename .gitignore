@@ -1,0 +1,36 @@
+# Nothing personal and nothing secret is ever committed.
+node_modules/
+tools/
+.agents/
+.claude/skills/*
+!.claude/skills/copy-this-reel/
+.claude/settings.local.json
+skills-lock.json
+
+# Your photos, music, downloaded reels and finished videos
+media/photos/*
+!media/photos/.gitkeep
+media/music/*
+!media/music/.gitkeep
+# media/sfx ships with the kit
+reels/*
+!reels/.gitkeep
+out/
+reel.json
+
+# Keys, logins and cookies (this kit needs none of these)
+.env
+.env.*
+.mcp.json
+client_secret*.json
+credentials.json
+token.json
+gmail-token.json
+*cookies*.txt
+*.pem
+*.key
+
+# Noise
+*.log
+.DS_Store
+Thumbs.db
