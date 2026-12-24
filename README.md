@@ -10,7 +10,7 @@ Send Claude a reel you like. Get the same edit with your own photos, made on you
 The tools inside the kit are free.
 
 ## How to start (first time)
-1. **Windows only:** install [Git for Windows](https://git-scm.com/downloads/win) (free). Keep clicking **Next**, then close and reopen Claude. Macs usually have it already.
+1. Set up Git (free). **Windows:** install [Git for Windows](https://git-scm.com/downloads/win), keep clicking **Next**, then close and reopen Claude. **Mac:** it is usually there already. If Claude says Git is required, open **Terminal**, type `xcode-select --install`, press Enter, click **Install**, then close and reopen Claude.
 2. Open the Claude desktop app, sign in and click the **Code** tab.
 3. Choose **Local**. Click **Start from scratch**, then **Open a folder**. Make a new empty folder, pick it and click **Select Folder**.
 4. Open [PROMPT.md](PROMPT.md), copy box 1, paste it into Claude and press Enter.
